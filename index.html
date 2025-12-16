@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasnain | Digital Marketing & Creative Graphics</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-dark: #003B4A;
+            --primary-light: #005A6B;
+            --accent: #FF7A3D;
+            --accent-light: #FF9A6D;
+            --light: #F5F7FA;
+            --medium: #E0E5EC;
+            --dark: #2C3E50;
+            --text: #333;
+            --text-light: #777;
+            --shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        body {
+            font-family: Segoe UI, sans-serif;
+            background: var(--light);
+            color: var(--text);
+        }
+
+        header {
+            position: fixed;
+            width: 100%;
+            background: var(--primary-dark);
+            padding: 20px 0;
+            z-index: 1000;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #fff;
+            font-size: 1.8rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 30px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .hero {
+            padding: 180px 0 100px;
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary-light));
+            color: white;
+        }
+
+        .profile-container {
+            width: 180px;
+            height: 180px;
+            margin: auto;
+            border-radius: 50%;
+            background: var(--medium);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            margin-top: 20px;
+            border-radius: 4px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .skills-grid, .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+        }
+
+        footer {
+            background: var(--primary-dark);
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="#" class="logo">Hasnain<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</header>
+
+<section id="home" class="hero">
+    <div class="container">
+        <div class="profile-container">
+            <i class="fas fa-user"></i>
+        </div>
+        <h1>Digital Marketing Specialist & Creative Graphics Enthusiast</h1>
+        <p>3+ years experience in digital marketing, data analysis and creative design.</p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="container">
+        <h2>Core Skills</h2>
+        <div class="skills-grid">
+            <div class="card">
+                <h3>Digital Marketing</h3>
+                <p>SEO, SEM, Content Strategy, Social Media Marketing</p>
+            </div>
+            <div class="card">
+                <h3>Microsoft Office</h3>
+                <p>Advanced Excel, PowerPoint, Reporting & Analysis</p>
+            </div>
+            <div class="card">
+                <h3>Graphic Design</h3>
+                <p>Photoshop, Branding, Social Media Visuals</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="card">
+                <h3>SEO Campaign</h3>
+                <p>150% organic traffic growth in 6 months.</p>
+            </div>
+            <div class="card">
+                <h3>Brand Revamp</h3>
+                <p>40% engagement increase on social media.</p>
+            </div>
+            <div class="card">
+                <h3>Excel Dashboard</h3>
+                <p>70% reporting time reduced.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2>Contact</h2>
+        <p style="text-align:center;">Email: hello@hasnainportfolio.com</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2023 Hasnain. All Rights Reserved.</p>
+</footer>
+
+</body>
+  </html>
+  
